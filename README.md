@@ -48,4 +48,4 @@ If you don't want them, open the options, go to **Pop-ups**, and choose **Never*
 ChattRoom was designed and tested by Adrift, with the help of Claude (an AI made by Anthropic). Adrift shaped the ideas and features and tested the addon on a Warmane 3.3.5a server, while Claude helped write the code.
 
 
-showcase video:
+showcase video:https://youtu.be/cpSvZrk-JEM?si=pOOd42KbNodRHWKp
