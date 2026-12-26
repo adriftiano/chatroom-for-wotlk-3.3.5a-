@@ -1,0 +1,12 @@
+## Interface: 30300
+## Title: ChattRoom
+## Notes: Messenger-style chat.
+## Version: 0.34
+## SavedVariables: ChattRoomDB
+
+ChattRoom.lua
+Themes.lua
+Popups.lua
+History.lua
+Messenger.lua
+Options.lua
